@@ -1,0 +1,18 @@
+{
+  "config": {
+    "embeddings_path": "artifacts/sample_embeddings.npz",
+    "output_path": "artifacts/sample_cluster.csv",
+    "n_clusters": 3,
+    "perplexity": 5.0,
+    "random_state": 42,
+    "max_iter": 500,
+    "use_umap": false
+  },
+  "projection_method": "tsne",
+  "cluster_counts": {
+    "2": 8,
+    "0": 8,
+    "1": 8
+  },
+  "inertia": 7.4510955810546875
+}

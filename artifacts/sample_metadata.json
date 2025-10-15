@@ -1,0 +1,13 @@
+{
+  "config": {
+    "embeddings_path": "artifacts/sample_embeddings.npz",
+    "index_path": "artifacts/sample_annoy.index",
+    "metadata_path": "artifacts/sample_metadata.csv",
+    "cluster_csv": "artifacts/sample_cluster.csv",
+    "n_trees": 10,
+    "include_clusters": true
+  },
+  "num_items": 24,
+  "dimension": 512,
+  "has_clusters": true
+}

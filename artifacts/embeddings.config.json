@@ -1,0 +1,11 @@
+{
+  "data_root": "/Users/chanamalluvinay/Documents/pro-12/sneakers-dataset/sneakers-dataset",
+  "output_path": "artifacts/embeddings.npz",
+  "model_name": "ViT-B-32",
+  "pretrained": "laion2b_s34b_b79k",
+  "batch_size": 16,
+  "num_workers": 4,
+  "device": null,
+  "normalize": true,
+  "force_overwrite": false
+}

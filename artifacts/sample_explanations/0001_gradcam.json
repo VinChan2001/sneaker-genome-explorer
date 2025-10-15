@@ -1,0 +1,14 @@
+{
+  "input": "sample_dataset_run/nike_cortez/0001.jpg",
+  "output": "artifacts/sample_explanations/0001_gradcam.png",
+  "class_idx": 502,
+  "class_name": "clog",
+  "config": {
+    "output_dir": "artifacts/sample_explanations",
+    "layer": "layer4",
+    "image_size": 224,
+    "device": "cpu",
+    "save_overlay": true,
+    "alpha": 0.45
+  }
+}

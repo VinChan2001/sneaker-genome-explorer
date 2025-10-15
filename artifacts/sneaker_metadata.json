@@ -1,0 +1,13 @@
+{
+  "config": {
+    "embeddings_path": "artifacts/embeddings.npz",
+    "index_path": "artifacts/sneaker_annoy.index",
+    "metadata_path": "artifacts/sneaker_metadata.csv",
+    "cluster_csv": "artifacts/cluster_results.csv",
+    "n_trees": 64,
+    "include_clusters": true
+  },
+  "num_items": 5953,
+  "dimension": 512,
+  "has_clusters": true
+}
